@@ -23,15 +23,41 @@
 		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		78CD0AC72E81E9BF004D60A1 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		78CD02AE2E74C737004D60A1 /* TH60.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TH60.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		78CD02BC2E74C73A004D60A1 /* TH60Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TH60Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		78CD02C62E74C73A004D60A1 /* TH60UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TH60UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		78CD0AC92E81E9E8004D60A1 /* Exceptions for "TH60" folder in "TH60" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 78CD02AD2E74C737004D60A1 /* TH60 */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		78CD02B02E74C737004D60A1 /* TH60 */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				78CD0AC92E81E9E8004D60A1 /* Exceptions for "TH60" folder in "TH60" target */,
+			);
 			path = TH60;
 			sourceTree = "<group>";
 		};
@@ -102,6 +128,7 @@
 				78CD02AA2E74C737004D60A1 /* Sources */,
 				78CD02AB2E74C737004D60A1 /* Frameworks */,
 				78CD02AC2E74C737004D60A1 /* Resources */,
+				78CD0AC72E81E9BF004D60A1 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
@@ -195,6 +222,8 @@
 			);
 			mainGroup = 78CD02A52E74C737004D60A1;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 78CD02AF2E74C737004D60A1 /* Products */;
 			projectDirPath = "";
@@ -391,8 +420,10 @@
 				CODE_SIGN_ENTITLEMENTS = TH60/TH60.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7L6855FVG5;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TH60/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = DeepCatch;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
@@ -409,8 +440,8 @@
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.4;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = DJU.TH60;
+				MARKETING_VERSION = 1.3;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jam.d33pc4tch;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
@@ -431,8 +462,10 @@
 				CODE_SIGN_ENTITLEMENTS = TH60/TH60.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7L6855FVG5;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TH60/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = DeepCatch;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
@@ -449,8 +482,8 @@
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.4;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = DJU.TH60;
+				MARKETING_VERSION = 1.3;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jam.d33pc4tch;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;

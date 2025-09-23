@@ -8,10 +8,16 @@
 import SwiftUI
 
 @main
-struct TH60App: App {
+struct TH_Novo_NotePlayApp: App {
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            NavigationView(content: {
+                ContentView()
+             
+            })
+
         }
     }
+
 }
